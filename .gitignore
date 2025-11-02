@@ -1,0 +1,63 @@
+# === Rust build artifacts ===
+/target/
+**/*.rs.bk
+
+# === Cargo specific ===
+Cargo.lock
+# (Keep Cargo.lock for binary apps, ignore for libraries — uncomment below if lib)
+# !Cargo.lock
+
+# === Generated files ===
+*.log
+*.out
+
+# === Backup / temporary files ===
+*.swp
+*.swo
+*.tmp
+*.bak
+*.old
+*~
+
+# === IDE & editor files ===
+
+# VSCode
+.vscode/
+
+# JetBrains / CLion / IntelliJ
+.idea/
+
+# Sublime
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+
+# Emacs
+*~
+
+# === OS-specific ===
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# === Testing and profiling ===
+/coverage/
+*.profraw
+*.profdata
+
+# === Custom project dirs (optional) ===
+/debug/
+/build/
+/dist/
+/docs/generated/
+/tmp/
